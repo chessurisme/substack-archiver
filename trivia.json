@@ -1,0 +1,468 @@
+{
+        "meta": {
+                "publication": "Random Nice Stuff",
+                "author": "Kyle Angelo Galendez",
+                "description": "A curiosity-driven index of all 27 weekly entries. Each entry contains a trivia fact, a curiosity question, and a pull quote to entice readers into the full article.",
+                "base_url": "https://randomnicestuff.substack.com"
+        },
+        "entries": [
+                {
+                        "week": 1,
+                        "title": "Random Nice Stuff",
+                        "slug": "week-1",
+                        "url": "https://randomnicestuff.substack.com/p/week-1",
+                        "published": "February 20, 2025",
+                        "trivia": "The color Indian Purple (#4a2668) has been historically associated with royalty and mystery—and this week, it was turned into four exclusive downloadable patterns.",
+                        "curiosity_question": "What happens when you put your work email on your phone—and why might you regret it?",
+                        "pull_quote": "Blades of grass slipped through little fingers, it fleet, as time flow on its stream.",
+                        "tags": [
+                                "color",
+                                "poetry",
+                                "chess",
+                                "design"
+                        ]
+                },
+                {
+                        "week": 2,
+                        "title": "February Picks",
+                        "slug": "week-2",
+                        "url": "https://randomnicestuff.substack.com/p/week-2",
+                        "published": "February 27, 2025",
+                        "trivia": "A total lunar eclipse on March 13–14, 2025 turned the Moon a rusty blood-red—visible across the entire Western Hemisphere.",
+                        "curiosity_question": "What if your phone notifications were replaced by a gentle puff of air or a shifting shadow—would you prefer that?",
+                        "pull_quote": "Now, colossal clouds tower above me—monumental, fearsome to watch. I feel like Ezekiel...",
+                        "tags": [
+                                "poetry",
+                                "lunar eclipse",
+                                "mindfulness",
+                                "riddle"
+                        ]
+                },
+                {
+                        "week": 3,
+                        "title": "Too Much Space and Time",
+                        "slug": "week-3",
+                        "url": "https://randomnicestuff.substack.com/p/week-3",
+                        "published": "March 6, 2025",
+                        "trivia": "In 1944, a poet named Dorothy Roe imagined a future where buttons replace dishwashing and rockets replace cars—and she was mostly right.",
+                        "curiosity_question": "What if a single comic book about a panda rescue was enough to make a child fall in love with reading forever?",
+                        "pull_quote": "Back then, time seemed a lot, like it was neverending...",
+                        "tags": [
+                                "nostalgia",
+                                "retro",
+                                "science",
+                                "recipe",
+                                "comics"
+                        ]
+                },
+                {
+                        "week": 4,
+                        "title": "Perplexing and Confusing",
+                        "slug": "week-4",
+                        "url": "https://randomnicestuff.substack.com/p/week-4",
+                        "published": "March 13, 2025",
+                        "trivia": "A 'board foot' is a unit of lumber equal to 144 cubic inches—and it took a YouTube video in Tagalog to finally explain it clearly.",
+                        "curiosity_question": "When you look at the RNS logo, do you see a face or a mountain first—and does your answer reveal something about how you see the world?",
+                        "pull_quote": "If you don't know where you are going, any road will get you there.—Lewis Carroll",
+                        "tags": [
+                                "curiosity",
+                                "math",
+                                "Alice in Wonderland",
+                                "chess",
+                                "riddle"
+                        ]
+                },
+                {
+                        "week": 5,
+                        "title": "Starting Most of Your Days",
+                        "slug": "week-5",
+                        "url": "https://randomnicestuff.substack.com/p/week-5",
+                        "published": "March 19, 2025",
+                        "trivia": "Coffee beans are technically not beans at all—they are seeds of a drupe fruit, often called a 'coffee cherry.' A fruit with only one seed is called a peaberry.",
+                        "curiosity_question": "What if drinking your morning coffee immediately after waking up is actually making your afternoons worse?",
+                        "pull_quote": "I wish I can save you all... sincerely yours, owner. Please save us... loving, drops of coffee.",
+                        "tags": [
+                                "coffee",
+                                "productivity",
+                                "checklist",
+                                "science",
+                                "poetry"
+                        ]
+                },
+                {
+                        "week": 6,
+                        "title": "March Picks",
+                        "slug": "week-6",
+                        "url": "https://randomnicestuff.substack.com/p/week-6",
+                        "published": "March 27, 2025",
+                        "trivia": "The sea sheep (Costasiella kuroshimae) is a real sea slug that looks like a cartoon—green, tiny, and oddly adorable.",
+                        "curiosity_question": "What makes pastel colors so universally calming—is it science, nostalgia, or something else entirely?",
+                        "pull_quote": "Just random. Just nice. Random Nice Stuff.",
+                        "tags": [
+                                "color",
+                                "pastel",
+                                "film",
+                                "icons",
+                                "design",
+                                "poetry"
+                        ]
+                },
+                {
+                        "week": 7,
+                        "title": "Deep Research",
+                        "slug": "week-7-deep-research",
+                        "url": "https://randomnicestuff.substack.com/p/week-7-deep-research",
+                        "published": "April 2, 2025",
+                        "trivia": "The most mysterious song on the internet—unidentified for decades—was finally found through deep collaborative research by internet sleuths.",
+                        "curiosity_question": "If AI can now write research papers, what is the one thing it still cannot replace in genuine academic inquiry?",
+                        "pull_quote": "A prompt is not a command. It is a piece of writing, a small act of imagination that conjures a world.",
+                        "tags": [
+                                "research",
+                                "AI",
+                                "tools",
+                                "deep research",
+                                "lost media"
+                        ]
+                },
+                {
+                        "week": 8,
+                        "title": "Our Manifesto",
+                        "slug": "week-8",
+                        "url": "https://randomnicestuff.substack.com/p/week-8",
+                        "published": "~April 9, 2025",
+                        "trivia": "The RNS manifesto was written to explain one simple truth: bombarding someone's inbox is invasive—so one gentle letter per week is an act of respect.",
+                        "curiosity_question": "What would a newsletter look like if it were designed around the reader's peace of mind rather than the author's engagement metrics?",
+                        "pull_quote": "A softly bundled mix of nice stuff—for you and your curious mind. We don't like too much noise. We secretly hate it.",
+                        "tags": [
+                                "manifesto",
+                                "philosophy",
+                                "newsletter",
+                                "intention"
+                        ]
+                },
+                {
+                        "week": 9,
+                        "title": "New Beginning",
+                        "slug": "week-9",
+                        "url": "https://randomnicestuff.substack.com/p/week-9",
+                        "published": "April 16, 2025",
+                        "trivia": "The scent of freshly cut grass is actually a distress signal from the plant—called 'green leaf volatiles.' What feels like calm to us is the plant's version of a cry for help.",
+                        "curiosity_question": "What would it feel like to describe your ideal secret garden—and then see it come to life through AI?",
+                        "pull_quote": "Our new beginnings don't always look like springtime to everyone. But to us? They're homecomings.",
+                        "tags": [
+                                "fresh start",
+                                "rain",
+                                "nature",
+                                "photography",
+                                "Eshe"
+                        ]
+                },
+                {
+                        "week": 10,
+                        "title": "Mindfulness",
+                        "slug": "week-10",
+                        "url": "https://randomnicestuff.substack.com/p/week-10",
+                        "published": "April 23, 2025",
+                        "trivia": "The prefrontal cortex—the part of the brain responsible for clear thinking, empathy, and awe—becomes less active during intense emotional states like fear or excitement.",
+                        "curiosity_question": "Why is the sky blue and not orange—and what does the answer have to do with the way we perceive beauty?",
+                        "pull_quote": "Mindfulness isn't about pushing emotions away. It's about noticing them, staying grounded, and allowing our thoughts and feelings to flow in harmony.",
+                        "tags": [
+                                "mindfulness",
+                                "neuroscience",
+                                "illustration",
+                                "art",
+                                "Anine Bösenberg"
+                        ]
+                },
+                {
+                        "week": 11,
+                        "title": "What Should You Put Inside Your Journal?",
+                        "slug": "week-11",
+                        "url": "https://randomnicestuff.substack.com/p/week-11",
+                        "published": "April 30, 2025",
+                        "trivia": "A journal can hold pressed flowers, wax seals, beach sand, fabric swatches, ticket stubs, and even a lock of hair—it is essentially a suitcase for memory.",
+                        "curiosity_question": "If you could build a digital journal that you fully owned and could never lose—what would you put inside it first?",
+                        "pull_quote": "A journal lets us express ourselves in a way that allows us to relive the moment each time we return to it.",
+                        "tags": [
+                                "journaling",
+                                "ALPS",
+                                "memory",
+                                "creativity",
+                                "digital"
+                        ]
+                },
+                {
+                        "week": 12,
+                        "title": "Crave Offline Moments",
+                        "slug": "week-12",
+                        "url": "https://randomnicestuff.substack.com/p/week-12",
+                        "published": "May 8, 2025",
+                        "trivia": "The concept of 'doomscrolling'—endlessly consuming distressing content—has been linked to increased anxiety, disrupted sleep, and reduced creativity.",
+                        "curiosity_question": "What offline moment have you been postponing—and what is actually stopping you from doing it today?",
+                        "pull_quote": "You might've missed something even bigger. Offline. You might've missed the meaning of what it is to be alive. To be human.",
+                        "tags": [
+                                "offline",
+                                "nature",
+                                "mindfulness",
+                                "screen time",
+                                "Eshe"
+                        ]
+                },
+                {
+                        "week": 13,
+                        "title": "Feeling Through Uncertainty",
+                        "slug": "week-13",
+                        "url": "https://randomnicestuff.substack.com/p/week-13",
+                        "published": "May 14, 2025",
+                        "trivia": "A poem written during injury-forced stillness became the catalyst for a poet named Rich to finally pick up his guitar again—after years of silence.",
+                        "curiosity_question": "When the unexpected sidelines you completely—what is the one thing you realize you've been meaning to do all along?",
+                        "pull_quote": "No longer moving a thousand miles an hour, I'm now finally standing still.",
+                        "tags": [
+                                "poetry",
+                                "uncertainty",
+                                "Rich",
+                                "comfort",
+                                "stillness"
+                        ]
+                },
+                {
+                        "week": 14,
+                        "title": "When Words Start Fires",
+                        "slug": "week-14",
+                        "url": "https://randomnicestuff.substack.com/p/week-14",
+                        "published": "May 21, 2025",
+                        "trivia": "A wildfire visible from space was used as a visual metaphor—because a single careless word, like a single spark, can consume an entire forest of relationships.",
+                        "curiosity_question": "Is there a sentence you've said that you wish you could take back—and what would you replace it with today?",
+                        "pull_quote": "Let's speak like gardeners—patient, deliberate, and full of care.",
+                        "tags": [
+                                "communication",
+                                "words",
+                                "relationships",
+                                "character",
+                                "Eshe"
+                        ]
+                },
+                {
+                        "week": 15,
+                        "title": "Soft System: Designing Life That Doesn't Hurt",
+                        "slug": "week-15",
+                        "url": "https://randomnicestuff.substack.com/p/week-15",
+                        "published": "May 28, 2025",
+                        "trivia": "James Clear found that people with the best self-control are typically those who need to use it the least—because they build environments that make discipline easier.",
+                        "curiosity_question": "What if your productivity system was designed around forgiveness instead of streaks—would you actually be more consistent?",
+                        "pull_quote": "When something is hitting you but not helping you—that's not discipline, that's violence.",
+                        "tags": [
+                                "productivity",
+                                "soft systems",
+                                "habits",
+                                "James Clear",
+                                "compassion"
+                        ]
+                },
+                {
+                        "week": 16,
+                        "title": "The Shape of Escape",
+                        "slug": "week-16",
+                        "url": "https://randomnicestuff.substack.com/p/week-16",
+                        "published": "June 4, 2025",
+                        "trivia": "The most restorative escapes don't require travel—a five-minute sit by a window, a walk without earbuds, or a meal eaten slowly can return you to yourself.",
+                        "curiosity_question": "What is your personal shape of escape—and when did you last actually do it?",
+                        "pull_quote": "Escape is not running away. It is returning—to the self that existed before the noise started.",
+                        "tags": [
+                                "rest",
+                                "escape",
+                                "stillness",
+                                "nature",
+                                "self"
+                        ]
+                },
+                {
+                        "week": 17,
+                        "title": "Our Collections",
+                        "slug": "week-17",
+                        "url": "https://randomnicestuff.substack.com/p/week-17",
+                        "published": "~June 2025",
+                        "trivia": "In a city in China, trains literally run through the middle of residential buildings—and the maps of that city are considered nearly useless by visitors.",
+                        "curiosity_question": "When your nervous system is overwhelmed, why doesn't meditation work immediately—and what should you do instead?",
+                        "pull_quote": "Did you know you've traveled to so many places? Some feel oddly familiar—like you've always been there.",
+                        "tags": [
+                                "collection",
+                                "neuroscience",
+                                "design",
+                                "memes",
+                                "productivity"
+                        ]
+                },
+                {
+                        "week": 18,
+                        "title": "The Pain Points of Having Scattered Notes",
+                        "slug": "week-18",
+                        "url": "https://randomnicestuff.substack.com/p/week-18",
+                        "published": "~June 2025",
+                        "trivia": "The universe organizes itself from stars to galaxies to superclusters—and yet our notes, which number far fewer than the stars, remain chaotic.",
+                        "curiosity_question": "If galaxies have cosmic order, why do our notes feel like a total mess—and what four principles can change that?",
+                        "pull_quote": "Even galaxies that seem cluttered to our eyes aren't really cluttered. They have their own cosmic order.",
+                        "tags": [
+                                "note-taking",
+                                "organization",
+                                "cosmos",
+                                "PKM",
+                                "reflection"
+                        ]
+                },
+                {
+                        "week": 19,
+                        "title": "Consistency is Rigid?",
+                        "slug": "week-19",
+                        "url": "https://randomnicestuff.substack.com/p/week-19",
+                        "published": "July 1, 2025",
+                        "trivia": "The sun rises every day—but not at the exact same minute. Birds migrate annually—but not on the exact same date. Nature is consistent through pattern, not perfection.",
+                        "curiosity_question": "What if missing a day doesn't break your streak—it just changes its shape?",
+                        "pull_quote": "Don't have much energy? Do the easy version. Find different ways to show up depending on the circumstances. Adaptability is the way of consistency.—James Clear",
+                        "tags": [
+                                "consistency",
+                                "habits",
+                                "nature",
+                                "soft systems",
+                                "James Clear"
+                        ]
+                },
+                {
+                        "week": 20,
+                        "title": "Have You Touched Grass Today?",
+                        "slug": "week-20",
+                        "url": "https://randomnicestuff.substack.com/p/week-20",
+                        "published": "July 10, 2025",
+                        "trivia": "Going barefoot on natural ground—a practice called 'earthing'—has been studied for its potential to reduce inflammation and improve mood through direct contact with the Earth's surface.",
+                        "curiosity_question": "What if fully enjoying nature isn't about where you go—but about which of your five senses you actually use when you're there?",
+                        "pull_quote": "All the power we have is what we have now.",
+                        "tags": [
+                                "nature",
+                                "outdoors",
+                                "mindfulness",
+                                "senses",
+                                "photography"
+                        ]
+                },
+                {
+                        "week": 21,
+                        "title": "Visual Noise and Home Screen",
+                        "slug": "week-21",
+                        "url": "https://randomnicestuff.substack.com/p/week-21",
+                        "published": "~November 2025",
+                        "trivia": "The average smartphone home screen contains enough competing visual elements to trigger decision fatigue before you've even unlocked your phone.",
+                        "curiosity_question": "Why do you sometimes open your phone and completely forget what you were going to do—and is your home screen partly to blame?",
+                        "pull_quote": "Just like when you open Google—you know what you want to search for, and Google gives you a search bar to do exactly that.",
+                        "tags": [
+                                "UX",
+                                "home screen",
+                                "focus",
+                                "minimalism",
+                                "design"
+                        ]
+                },
+                {
+                        "week": 22,
+                        "title": "When You Forget Your Phone, Where Are You?",
+                        "slug": "week-22",
+                        "url": "https://randomnicestuff.substack.com/p/week-22",
+                        "published": "January 21, 2026",
+                        "trivia": "Boredom is not emptiness—it is nourished soil, where creativity has room to take root. The moments we forget our phones are often the moments we feel most like ourselves.",
+                        "curiosity_question": "Can you recall the last time you were so absorbed in something that you completely forgot your phone existed—and what were you doing?",
+                        "pull_quote": "There is an appointed time for everything, a time for every activity under the heavens.—Ecclesiastes 3:1",
+                        "tags": [
+                                "screen-free",
+                                "presence",
+                                "offline",
+                                "boredom",
+                                "creativity"
+                        ]
+                },
+                {
+                        "week": 23,
+                        "title": "I See It. I Hear It. What Now?",
+                        "slug": "week-23",
+                        "url": "https://randomnicestuff.substack.com/p/week-23",
+                        "published": "January 28, 2026",
+                        "trivia": "The Beroeans of the first century were praised for carefully examining new information before accepting it—a practice that mirrors what we now call media literacy.",
+                        "curiosity_question": "When was the last time you shared something online without fully verifying it first—and what would have happened if you had paused?",
+                        "pull_quote": "Noble-mindedness is not skepticism—it is careful, humble, and thorough examination of what we hear.",
+                        "tags": [
+                                "media literacy",
+                                "information",
+                                "critical thinking",
+                                "Beroeans",
+                                "art"
+                        ]
+                },
+                {
+                        "week": 24,
+                        "title": "You Should Rest in Your Rest Time",
+                        "slug": "week-24",
+                        "url": "https://randomnicestuff.substack.com/p/week-24",
+                        "published": "~February 2026",
+                        "trivia": "Reading a book, watching a show, or playing a game while lying down is leisure—not restorative rest. True rest leaves you refreshed; leisure entertains but can also tire you.",
+                        "curiosity_question": "If you are exhausted but scrolling your phone 'to relax'—are you actually resting, or just postponing recovery?",
+                        "pull_quote": "Better is a handful of rest than two handfuls of hard work and chasing after the wind.—Ecclesiastes 4:6",
+                        "tags": [
+                                "rest",
+                                "sleep",
+                                "leisure",
+                                "recovery",
+                                "wellbeing"
+                        ]
+                },
+                {
+                        "week": 25,
+                        "title": "Why Notifications Rarely Deliver What They Promise",
+                        "slug": "week-25",
+                        "url": "https://randomnicestuff.substack.com/p/week-25",
+                        "published": "February 13, 2026",
+                        "trivia": "The average person receives more than 40 phone notifications per day—and research shows that even a single notification is enough to fragment your focus for several minutes.",
+                        "curiosity_question": "What if every buzz of your phone is quietly teaching your brain to live in anticipation rather than in the present moment?",
+                        "pull_quote": "Not every ping deserves your nervous system.",
+                        "tags": [
+                                "notifications",
+                                "focus",
+                                "digital wellness",
+                                "teal",
+                                "mindfulness"
+                        ]
+                },
+                {
+                        "week": 26,
+                        "title": "Before You Scroll Any Further... Zoom Out",
+                        "slug": "week-26",
+                        "url": "https://randomnicestuff.substack.com/p/week-26",
+                        "published": "~February 19, 2026",
+                        "trivia": "Our solar system moves around the Milky Way at 828,000 km/h—and even at that speed, one full orbit takes approximately 230 million years.",
+                        "curiosity_question": "If the Webb Telescope shows us stars that died thousands of years ago, what does it mean that we are always seeing the universe's past—never its present?",
+                        "pull_quote": "We are small, and yet we are enough.",
+                        "tags": [
+                                "cosmos",
+                                "space",
+                                "Webb telescope",
+                                "Earth",
+                                "perspective",
+                                "arthropods"
+                        ]
+                },
+                {
+                        "week": 27,
+                        "title": "Are We Borrowing From Nature?",
+                        "slug": "week-27",
+                        "url": "https://randomnicestuff.substack.com/p/week-27",
+                        "published": "February 25, 2026",
+                        "trivia": "Woodpecker skulls inspired modern helmet design—their bones absorb shock so efficiently that engineers studied them to protect human heads from impact.",
+                        "curiosity_question": "If nature has already solved most of our engineering problems—why do we keep trying to invent from scratch?",
+                        "pull_quote": "Ask the animals, and they will instruct you; ask the birds of the sky, and they will tell you.—Job 12:7",
+                        "tags": [
+                                "biomimicry",
+                                "nature",
+                                "architecture",
+                                "science",
+                                "Bosco Verticale"
+                        ]
+                }
+        ]
+}
